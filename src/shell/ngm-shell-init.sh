@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-cat ./ngm-helpers.sh
+cat "$(dirname $(readlink -f "$(dirname $0)/ngm"))/shell/ngm-helpers.sh"

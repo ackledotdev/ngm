@@ -1,12 +1,5 @@
 #!/usr/bin/env node
 
-if (process.argv.length > 2 && process.argv[2] === 'shell') {
-	process.stdout.write(
-		await import('./commands/shell.ts').then((mod) => mod.shellpers)
-	);
-	process.exit(0);
-}
-
 import yargs from 'yargs';
 import { hideBin } from 'yargs/helpers';
 
