@@ -17,15 +17,16 @@
 	"author": "Akhil Pillai <ackledotdev@gmail.com>",
 	"type": "module",
 	"bin": {
-		"ngm": "dist/index.js"
+		"ngm": "dist/index.js",
+		"ngm-shell-init": "dist/shell/ngm-shell-init.sh"
 	},
 	"scripts": {
 		"start": "tsx src/index.ts",
-		"build": "npm run shellpercopy && npm run fmt && rm -drf dist && tsc",
+		"build": "npm run fmt && rm -drf dist && tsc && npm run cp-shell-dist",
+		"cp-shell-dist": "cp -r src/shell/ dist/shell/",
 		"bump": "bumpp",
 		"fmt": "prettier --write .",
-		"prepublishOnly": "npm run build && npm run bump",
-		"shellpercopy": "tsx scripts/shellperCopy.ts"
+		"prepublishOnly": "npm run build && npm run bump"
 	},
 	"dependencies": {
 		"chalk": "^6.0.1",
