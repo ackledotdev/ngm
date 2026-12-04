@@ -28,7 +28,7 @@ export const handler = async () => {
 
 			const gitStatResult =
 				physicalRepoValidationResult === true
-					? await exec(['status', '-s'], repo!.path)
+					? await exec(['status', '--porcelain'], repo!.path)
 					: null;
 
 			const printStr = (() => {
