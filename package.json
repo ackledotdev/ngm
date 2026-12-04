@@ -28,19 +28,19 @@
 		"shellpercopy": "tsx scripts/shellperCopy.ts"
 	},
 	"dependencies": {
-		"chalk": "^5.6.2",
-		"dugite": "^3.3.2",
+		"chalk": "^6.0.1",
+		"dugite": "^3.3.3",
 		"env-paths": "^4.0.0",
 		"jsoning": "^1.0.1",
 		"yargs": "^18.2.0"
 	},
 	"devDependencies": {
-		"@types/node": "^25.9.9",
+		"@types/node": "^26.6.11",
 		"@types/yargs": "^17.0.35",
-		"bumpp": "^10.4.1",
-		"npm-check-updates": "^19.6.6",
-		"prettier": "^3.9.10",
+		"bumpp": "^12.3.0",
+		"npm-check-updates": "^23.1.1",
+		"prettier": "^3.10.2",
 		"tsx": "^4.23.15",
-		"typescript": "^5.9.3"
+		"typescript": "^7.0.2"
 	}
 }
