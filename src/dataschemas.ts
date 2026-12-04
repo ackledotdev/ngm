@@ -16,22 +16,20 @@ export enum PhysicalRepoValidationError {
 }
 
 export function validateRepoSchema(obj: any): obj is RepoEntry {
-	if (
-		!(
-			obj &&
-			typeof obj === 'object' &&
-			'path' in obj &&
-			typeof obj.path === 'string' &&
-			'timestamps' in obj &&
-			typeof obj.timestamps === 'object' &&
-			((ts) =>
-				'timestamp' in ts &&
-				typeof ts.registered === 'number' &&
-				'lastFetched' in ts &&
-				typeof ts.lastFetched === 'number')(obj.timestamps) &&
-			(!('nickname' in obj) || typeof obj.nickname === 'string')
-		)
-	)
+	if (!(
+		obj &&
+		typeof obj === 'object' &&
+		'path' in obj &&
+		typeof obj.path === 'string' &&
+		'timestamps' in obj &&
+		typeof obj.timestamps === 'object' &&
+		((ts) =>
+			'timestamp' in ts &&
+			typeof ts.registered === 'number' &&
+			'lastFetched' in ts &&
+			typeof ts.lastFetched === 'number')(obj.timestamps) &&
+		(!('nickname' in obj) || typeof obj.nickname === 'string')
+	))
 		return false;
 
 	if (
