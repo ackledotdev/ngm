@@ -4,6 +4,12 @@ Node Git Manager is a simple tool to manage your local Git repositories. It allo
 
 Run batch actions on repos, such as `fetch`, `pull`, `status`, and more.
 
+**NOTE: This project is no longer being actively maintained. See the successor [`lgm`](https://github.com/ackledotdev/lgm), written in Rust.**
+
+## Contributing
+
+Contributions are welcome! Please read the [contributing guidelines](CONTRIBUTING.md).
+
 ## Installation
 
 ```bash
