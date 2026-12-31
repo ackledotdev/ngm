@@ -5,6 +5,12 @@ It allows you to run batch commands on all your repositories simultaneously.
 
 Run batch actions on repos, such as `fetch`, `pull`, `status`, and more.
 
+**NOTE: This project is no longer being actively maintained. See the successor [`lgm`](https://github.com/ackledotdev/lgm), written in Rust.**
+
+## Contributing
+
+Contributions are welcome! Please read the [contributing guidelines](CONTRIBUTING.md).
+
 ## Installation
 
 Install `node-git-manager` globally with your preferred Node.js package manager.
